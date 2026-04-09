@@ -1,7 +1,5 @@
 # Registro de Resolução de Conflito
 
-**O que causou o conflito:** O conflito ocorreu no arquivo 'conflito.txt' porque as branches 'feat/conflito-azul' e 'feat/conflito-verde' alteraram a mesma linha do arquivo com conteúdos diferentes (uma definindo como azul e a outra como verde).
-
-**Como decidi qual versão manter:** Decidi manter a versão da branch verde para finalizar o merge, pois foi a última alteração lógica planejada para o exercício.
-
-**Comando usado para marcar como resolvido:** Após editar o arquivo manualmente para remover as marcações (<<<<<<<, =======, >>>>>>>), utilizei o comando 'git add exercicios/ex03-conflito/conflito.txt' e em seguida 'git commit' para concluir o merge.
+**O que causou o conflito:** O arquivo 'conflito.txt' foi alterado simultaneamente nas branches 'feat/conflito-azul' e 'feat/conflito-verde'.
+**Como decidi qual versão manter:** Optei por manter a versão da branch verde.
+**Comando usado para resolver:** Edição manual do arquivo, seguido de 'git add' e 'git commit'.
